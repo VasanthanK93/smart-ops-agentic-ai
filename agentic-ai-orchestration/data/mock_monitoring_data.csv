@@ -1,0 +1,7 @@
+timestamp,source,metric_name,metric_value,log_level
+2025-08-10T13:30:00Z,Prometheus,cpu_usage,0.85,info
+2025-08-10T13:30:00Z,Splunk,login_failures,5,warn
+2025-08-10T13:31:00Z,Prometheus,memory_usage,0.92,error
+2025-08-10T13:31:00Z,Workday,new_hires,2,info
+2025-08-10T13:32:00Z,Splunk,database_errors,10,critical
+2025-08-10T13:32:00Z,Prometheus,disk_space,0.98,critical

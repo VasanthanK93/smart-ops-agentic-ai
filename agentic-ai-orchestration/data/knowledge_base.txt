@@ -1,0 +1,6 @@
+High CPU usage is often caused by a runaway process or a heavy workload. Check the process list for any unusual activity.
+Memory usage above 90% is critical and can lead to system instability. Consider restarting the application or increasing memory allocation.
+Login failures can indicate a brute-force attack. Block the source IP address if multiple failures are detected from the same source.
+Database errors are critical and can lead to data loss. The database administrator should be notified immediately.
+Disk space nearing full capacity can cause system-wide issues. Clean up unnecessary files or add more storage.
+New hires are onboarded through the Workday system. An increase in new hires is normal during the hiring season.

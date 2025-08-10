@@ -1,0 +1,42 @@
+{
+    "record": {
+        "timestamp": "2025-08-10T13:31:00Z",
+        "source": "Prometheus",
+        "metric_name": "memory_usage",
+        "metric_value": "0.92",
+        "log_level": "error"
+    },
+    "reason": "High Memory Usage",
+    "severity": "critical",
+    "context": [
+        "Memory usage above 90% is critical and can lead to system instability. Consider restarting the application or increasing memory allocation."
+    ]
+}
+{
+    "record": {
+        "timestamp": "2025-08-10T13:32:00Z",
+        "source": "Splunk",
+        "metric_name": "database_errors",
+        "metric_value": "10",
+        "log_level": "critical"
+    },
+    "reason": "Log level is critical",
+    "severity": "critical",
+    "context": [
+        "Database errors are critical and can lead to data loss. The database administrator should be notified immediately."
+    ]
+}
+{
+    "record": {
+        "timestamp": "2025-08-10T13:32:00Z",
+        "source": "Prometheus",
+        "metric_name": "disk_space",
+        "metric_value": "0.98",
+        "log_level": "critical"
+    },
+    "reason": "Low Disk Space",
+    "severity": "critical",
+    "context": [
+        "Disk space nearing full capacity can cause system-wide issues. Clean up unnecessary files or add more storage."
+    ]
+}
